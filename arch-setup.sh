@@ -22,6 +22,9 @@ sudo -v
 
 log 'Installing/updating packages...'
 packages=(
+    # System
+    fwupd
+
     # Hyprland / Wayland
     hyprland
     hyprpaper
